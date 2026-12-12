@@ -1,0 +1,21 @@
+{
+ "schema": 1,
+ "product": "quakes",
+ "title": "The world's earthquakes: M4.5+ for 30 days, M2.5+ for 7, the significant for 30 (USGS real-time feeds)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-12T11:56:53Z",
+ "updated": "2026-12-12T11:56:53Z",
+ "hour": "2026-12-12T11:56:02Z",
+ "modelRun": null,
+ "source": "U.S. Geological Survey",
+ "hours": [
+  "2026-12-12T11:56:02Z"
+ ],
+ "files": {
+  "quakes.json": {
+   "bytes": 182047,
+   "sha256": "d87d9514141948dfcd794e0a38ae254475426b760d234dd746bc45f0d0064f7c"
+  }
+ }
+}
