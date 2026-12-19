@@ -1,0 +1,15 @@
+{
+ "schema": 1,
+ "generated": "2026-12-19T20:26:02Z",
+ "mode": "full",
+ "fates": {
+  "quakes": "fresh"
+ },
+ "reasons": {},
+ "built": {},
+ "withheld": {},
+ "deploy": true,
+ "notes": [],
+ "behind": [],
+ "tile_keys": {}
+}
