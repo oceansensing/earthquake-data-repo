@@ -1,0 +1,37 @@
+{
+ "schema": 2,
+ "generated": "2027-01-02T19:25:00Z",
+ "mode": "full",
+ "run": {
+  "id": "53345983340",
+  "url": "https://github.com/oceansensing/earthquake-data-repo/actions/runs/53345983340"
+ },
+ "schedule": {
+  "crons": [
+   "*/10 * * * *"
+  ],
+  "longestGapHours": 0.17
+ },
+ "products": {
+  "quakes": {
+   "title": "The world's earthquakes: M4.5+ for 30 days, M2.5+ for 7, the significant for 30 (USGS real-time feeds)",
+   "roots": [
+    "quakes.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T19:25:00Z",
+   "updated": "2027-01-02T19:25:00Z",
+   "hour": "2027-01-02T19:24:00Z",
+   "modelRun": null,
+   "source": "U.S. Geological Survey",
+   "hours": [
+    "2027-01-02T19:24:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.02,
+   "nearestOffsetHours": 0.02
+  }
+ }
+}
